@@ -433,7 +433,10 @@
 
   // Signed in-ice deals (baked in — sheet rows "Ice N" override these once filled).
   // None committed yet — all 10 in-ice pairs are open inventory.
-  var ICE_SEED = {};   // no in-ice logos committed yet — all 10 pairs open
+  var ICE_SEED = {   // 2026-12-08 MJ: Pro Pics + DPW go on the ice; 2 existing logos come off (which 2 = TBC with Jack)
+    1:{st:'sold', sp:'Discount Property Warehouse (DPW)', cash:0, incl:true},
+    2:{st:'sold', sp:'Pro Pics', cash:0, incl:true}
+  };
   function applyIceSeed(){
     ICE.forEach(function(p){ if(p.house) return; p.st='available'; p.sp=''; p.logo=''; p.art=''; p.cash=0; p.trade=0; p.incl=false; });
     Object.keys(ICE_SEED).forEach(function(n){
